@@ -1,4 +1,4 @@
-## Hi there is Elio Chale👋
+## Hi there is Chale👋
 
 <!--
 **ElioChale/ElioChale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
